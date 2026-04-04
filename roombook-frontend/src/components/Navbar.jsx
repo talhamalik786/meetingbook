@@ -100,7 +100,7 @@ const Navbar = () => {
       
       {/* Left — Logo */}
       <Link to="/rooms" className="text-xl font-bold text-blue-600 tracking-tight">
-        RoomBook
+        MeetBook
       </Link>
 
       {/* Right — Nav links + user info */}
